@@ -1,0 +1,155 @@
+@font-face {
+  font-family: 'Vazir-mtn-reg';
+  src: url(./fonts/Vazirmatn/Vazirmatn-Regular.ttf);
+}
+@font-face {
+  font-family: 'Vazir-mtn-bold';
+  src: url(./fonts/Vazirmatn/Vazirmatn-Bold.ttf);
+}
+/* =========================
+   CSS RESET
+========================= */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  font-size: 62.5%;
+}
+
+body {
+  min-height: 100vh;
+  direction: rtl;
+  line-height: 1.5;
+  font-family: 'Vazir-mtn-reg';
+  background-color: #ffffff;
+  color: #172554;
+}
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font: inherit;
+}
+
+p {
+  margin: 0;
+}
+
+strong,
+b {
+  font-weight: 700;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+a {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* =========================
+   LISTS
+========================= */
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* =========================
+   BUTTONS & INPUTS
+========================= */
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+input,
+textarea {
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button:disabled,
+input:disabled {
+  cursor: not-allowed;
+}
+
+/* =========================
+   MEDIA
+========================= */
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* =========================
+   ACCESSIBILITY
+========================= */
+
+:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+
+#app {
+  min-height: 100vh;
+}
+
+.container{
+  width: 90%;
+  margin: 0 auto;
+}
